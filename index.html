@@ -1,124 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>whyd - Find Out Why Your Linux PC Froze or Crashed</title>
-<meta name="description" content="whyd reads the journal of your previous boot and tells you in one screen why your Linux PC froze, crashed or shut down. A simple terminal tool for Arch Linux and systemd users.">
-<meta name="keywords" content="archlinux, bubbletea, cli, crash, diagnostics, go, journalctl, journald, linux, log-analysis, logs, oom, systemd, terminal, troubleshooting, tui">
-<meta name="author" content="whyd contributors">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip">
-<meta property="og:type" content="website">
-<meta property="og:title" content="whyd - Find Out Why Your Linux PC Froze or Crashed">
-<meta property="og:description" content="whyd reads the journal of the previous boot and tells you in one screen why your Linux PC froze, crashed or shut down.">
-<meta property="og:url" content="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip">
-<meta property="og:site_name" content="whyd">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="whyd - Find Out Why Your Linux PC Froze or Crashed">
-<meta name="twitter:description" content="whyd reads the journal of the previous boot and tells you in one screen why your Linux PC froze, crashed or shut down.">
-<meta name="theme-color" content="#1f2430">
-</head>
+<meta content="whyd reads the journal of your previous boot and tells you in one screen why your Linux PC froze, crashed or shut down. A simple terminal tool for Arch Linux and systemd users." name="description"/>
+<meta content="archlinux, bubbletea, cli, crash, diagnostics, go, journalctl, journald, linux, log-analysis, logs, oom, systemd, terminal, troubleshooting, tui" name="keywords"/>
+<meta content="whyd contributors" name="author"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="whyd - Find Out Why Your Linux PC Froze or Crashed" property="og:title"/>
+<meta content="whyd reads the journal of the previous boot and tells you in one screen why your Linux PC froze, crashed or shut down." property="og:description"/>
+<meta content="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip" property="og:url"/>
+<meta content="whyd" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="whyd - Find Out Why Your Linux PC Froze or Crashed" name="twitter:title"/>
+<meta content="whyd reads the journal of the previous boot and tells you in one screen why your Linux PC froze, crashed or shut down." name="twitter:description"/>
+<meta content="#1f2430" name="theme-color"/>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
 <body style="margin:0; padding:0; background-color:#f5f6f8; color:#23272f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.7; font-size:17px; -webkit-font-smoothing:antialiased;">
-
 <div style="max-width:860px; margin:0 auto; padding:0 20px 60px 20px;">
-
-  <header style="text-align:center; padding:56px 0 40px 0;">
-    <h1 style="font-size:2.4em; line-height:1.25; margin:0 0 18px 0; color:#141821; font-weight:800; letter-spacing:-0.5px;">🔍 whyd - Understand why your Linux PC crashed</h1>
-    <p style="font-size:1.15em; color:#4a5160; max-width:640px; margin:0 auto 32px auto;">whyd reads the journal of the previous boot and tells you in one screen why your computer froze, crashed or shut down.</p>
-    <p style="margin:0 0 30px 0;">
-      <a href="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip" style="display:inline-block; background-color:#e0457b; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.1em; padding:16px 42px; border-radius:10px; box-shadow:0 6px 18px rgba(224,69,123,0.35);">Download whyd</a>
-    </p>
-    <p style="font-size:0.98em; color:#5b6272; margin:0;">Visit this link to download the application.</p>
-  </header>
-
-  <section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
-    <h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">💡 What whyd Does</h2>
-    <p style="margin:0 0 16px 0;">When a computer freezes or shuts down on its own, the reason is almost always written down somewhere in a log file. The problem is that these log files are long, technical and hard to read. Most people never find out what actually went wrong.</p>
-    <p style="margin:0 0 16px 0;">whyd solves that problem. It opens the log of your previous session, looks through it for the moments that matter, and shows you a short, clear summary on a single screen. Instead of scrolling through thousands of lines of text, you get a plain answer to a simple question: what happened to my computer?</p>
-    <p style="margin:0;">It is designed to be the very first thing you run after a surprise crash or an unexpected shutdown, so you can stop guessing and start fixing.</p>
-  </section>
-
-  <section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
-    <h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">✨ Key Features</h2>
-    <ul style="margin:0; padding-left:22px;">
-      <li style="margin-bottom:12px;"><strong>One-screen summary.</strong> All the important findings are collected in a single view, so you do not need to hunt through pages of text.</li>
-      <li style="margin-bottom:12px;"><strong>Reads the previous boot.</strong> whyd focuses on the session that ended badly, not the one you are using right now.</li>
-      <li style="margin-bottom:12px;"><strong>Highlights memory problems.</strong> Out-of-memory situations are a very common cause of freezes, and whyd makes them easy to spot.</li>
-      <li style="margin-bottom:12px;"><strong>Clear error grouping.</strong> Repeated messages are grouped together so the noise disappears and the real cause stands out.</li>
-      <li style="margin-bottom:12px;"><strong>Built for the terminal.</strong> It runs right where you already work, with no desktop environment required.</li>
-      <li style="margin-bottom:12px;"><strong>Fast and lightweight.</strong> There is no background service to install and no long setup process.</li>
-      <li style="margin-bottom:0;"><strong>Helpful for sharing.</strong> The summary is short enough to copy into a forum post when you ask for help.</li>
-    </ul>
-  </section>
-
-  <section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
-    <h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🚀 Getting Started</h2>
-    <p style="margin:0 0 16px 0;">Getting whyd takes just a moment. There is no account to create and nothing to sign up for.</p>
-    <ol style="margin:0 0 22px 0; padding-left:22px;">
-      <li style="margin-bottom:12px;">Open the download page using the link below.</li>
-      <li style="margin-bottom:12px;">Choose the file that matches your computer.</li>
-      <li style="margin-bottom:0;">Follow the short instructions on the download page to get it running.</li>
-    </ol>
-    <p style="margin:0 0 26px 0;">Visit this link to download the application.</p>
-    <p style="margin:0;">
-      <a href="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip" style="display:inline-block; background-color:#2f6feb; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05em; padding:14px 34px; border-radius:10px; box-shadow:0 5px 14px rgba(47,111,235,0.32);">Go to the Download Page</a>
-    </p>
-  </section>
-
-  <section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
-    <h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🖥️ How to Use It</h2>
-    <p style="margin:0 0 16px 0;">You do not need to be a programmer to use whyd. The idea is simple: after your computer has restarted from a crash, open your terminal and start whyd. It will do the reading for you.</p>
-    <p style="margin:0 0 16px 0;">Once the summary appears, look for the lines that are marked as problems. These are the messages that explain what went wrong. If you see a note about memory, your computer likely ran out of available memory. If you see a note about a device or a service, that component is the likely culprit.</p>
-    <p style="margin:0 0 16px 0;">You can move through the results, close the summary and reopen it at any time. Nothing is changed on your system: whyd only reads information that already exists.</p>
-    <p style="margin:0;">If you want a second opinion, copy the short summary and share it with a friend or on a support forum. Because the output is condensed, it is far easier for someone else to understand than a full log file.</p>
-  </section>
-
-  <section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
-    <h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🎯 Who It Is For</h2>
-    <p style="margin:0 0 16px 0;">whyd is made for anyone who uses a Linux desktop or laptop and has ever been left staring at a black screen wondering what happened. That includes students, office workers, hobbyists and system administrators who want a quick answer instead of a long investigation.</p>
-    <p style="margin:0;">It is especially useful if you run a system that keeps its logs in the standard systemd journal, which is the default on most modern Linux distributions, including Arch Linux.</p>
-  </section>
-
-  <section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
-    <h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">❓ Common Questions</h2>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#141821;">Does whyd fix my computer?</p>
-    <p style="margin:0 0 20px 0;">No. whyd explains what happened. It does not repair anything, because the right repair depends on the cause it finds. Think of it as a clear diagnosis rather than a repair tool.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#141821;">Will it change my files or settings?</p>
-    <p style="margin:0 0 20px 0;">No. whyd only reads existing log information. It does not modify, delete or upload anything.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#141821;">Do I need to be online to use it?</p>
-    <p style="margin:0 0 20px 0;">Only for the download. After that, whyd works entirely on your own computer.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#141821;">What if the summary is empty?</p>
-    <p style="margin:0 0 20px 0;">An empty summary usually means the previous session ended cleanly, or that it was not saved. Try again right after a shutdown that happened unexpectedly.</p>
-
-    <p style="margin:0 0 6px 0; font-weight:700; color:#141821;">Is it hard to install?</p>
-    <p style="margin:0;">The download page keeps it simple. Visit the link, pick your file and follow along. Most people are done in a couple of minutes.</p>
-  </section>
-
-  <section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
-    <h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🛠️ If Something Goes Wrong</h2>
-    <p style="margin:0 0 16px 0;">If the download does not start, refresh the page and try again. If your browser warns you about the file, make sure it came from the official download link shown on this page before continuing.</p>
-    <p style="margin:0;">If whyd opens but shows nothing useful, restart the computer and run it again after the next unexpected shutdown. The tool can only report on a session that was recorded.</p>
-  </section>
-
-  <section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
-    <h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🧩 About the Project</h2>
-    <p style="margin:0 0 16px 0;">whyd is a small, focused command-line tool written in Go. It presents its results in a friendly terminal interface, which means it stays out of your way and feels familiar whether you use the keyboard or the mouse in your terminal emulator.</p>
-    <p style="margin:0;">It works with the standard logging system used by systemd-based distributions, and it is commonly used on Arch Linux. Because it depends only on your existing logs, there is no extra service to keep running in the background.</p>
-  </section>
-
-  <footer style="text-align:center; padding:36px 20px 10px 20px;">
-    <p style="margin:0 0 18px 0;">
-      <a href="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip" style="display:inline-block; background-color:#16a085; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05em; padding:14px 34px; border-radius:10px; box-shadow:0 5px 14px rgba(22,160,133,0.32);">Download whyd Now</a>
-    </p>
-    <p style="font-size:0.92em; color:#7a8291; margin:0;">whyd - crash diagnostics for Linux, on one screen.</p>
-  </footer>
-
+<header style="text-align:center; padding:56px 0 40px 0;">
+<h1 style="font-size:2.4em; line-height:1.25; margin:0 0 18px 0; color:#141821; font-weight:800; letter-spacing:-0.5px;">🔍 whyd - Understand why your Linux PC crashed</h1>
+<p style="font-size:1.15em; color:#4a5160; max-width:640px; margin:0 auto 32px auto;">whyd reads the journal of the previous boot and tells you in one screen why your computer froze, crashed or shut down.</p>
+<p style="margin:0 0 30px 0;">
+<a href="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip" style="display:inline-block; background-color:#e0457b; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.1em; padding:16px 42px; border-radius:10px; box-shadow:0 6px 18px rgba(224,69,123,0.35);">Download whyd</a>
+</p>
+<p style="font-size:0.98em; color:#5b6272; margin:0;">Visit this link to download the application.</p>
+</header>
+<section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
+<h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">💡 What whyd Does</h2>
+<p style="margin:0 0 16px 0;">When a computer freezes or shuts down on its own, the reason is almost always written down somewhere in a log file. The problem is that these log files are long, technical and hard to read. Most people never find out what actually went wrong.</p>
+<p style="margin:0 0 16px 0;">whyd solves that problem. It opens the log of your previous session, looks through it for the moments that matter, and shows you a short, clear summary on a single screen. Instead of scrolling through thousands of lines of text, you get a plain answer to a simple question: what happened to my computer?</p>
+<p style="margin:0;">It is designed to be the very first thing you run after a surprise crash or an unexpected shutdown, so you can stop guessing and start fixing.</p>
+</section>
+<section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
+<h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">✨ Key Features</h2>
+<ul style="margin:0; padding-left:22px;">
+<li style="margin-bottom:12px;"><strong>One-screen summary.</strong> All the important findings are collected in a single view, so you do not need to hunt through pages of text.</li>
+<li style="margin-bottom:12px;"><strong>Reads the previous boot.</strong> whyd focuses on the session that ended badly, not the one you are using right now.</li>
+<li style="margin-bottom:12px;"><strong>Highlights memory problems.</strong> Out-of-memory situations are a very common cause of freezes, and whyd makes them easy to spot.</li>
+<li style="margin-bottom:12px;"><strong>Clear error grouping.</strong> Repeated messages are grouped together so the noise disappears and the real cause stands out.</li>
+<li style="margin-bottom:12px;"><strong>Built for the terminal.</strong> It runs right where you already work, with no desktop environment required.</li>
+<li style="margin-bottom:12px;"><strong>Fast and lightweight.</strong> There is no background service to install and no long setup process.</li>
+<li style="margin-bottom:0;"><strong>Helpful for sharing.</strong> The summary is short enough to copy into a forum post when you ask for help.</li>
+</ul>
+</section>
+<section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
+<h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🚀 Getting Started</h2>
+<p style="margin:0 0 16px 0;">Getting whyd takes just a moment. There is no account to create and nothing to sign up for.</p>
+<ol style="margin:0 0 22px 0; padding-left:22px;">
+<li style="margin-bottom:12px;">Open the download page using the link below.</li>
+<li style="margin-bottom:12px;">Choose the file that matches your computer.</li>
+<li style="margin-bottom:0;">Follow the short instructions on the download page to get it running.</li>
+</ol>
+<p style="margin:0 0 26px 0;">Visit this link to download the application.</p>
+<p style="margin:0;">
+<a href="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip" style="display:inline-block; background-color:#2f6feb; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05em; padding:14px 34px; border-radius:10px; box-shadow:0 5px 14px rgba(47,111,235,0.32);">Go to the Download Page</a>
+</p>
+</section>
+<section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
+<h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🖥️ How to Use It</h2>
+<p style="margin:0 0 16px 0;">You do not need to be a programmer to use whyd. The idea is simple: after your computer has restarted from a crash, open your terminal and start whyd. It will do the reading for you.</p>
+<p style="margin:0 0 16px 0;">Once the summary appears, look for the lines that are marked as problems. These are the messages that explain what went wrong. If you see a note about memory, your computer likely ran out of available memory. If you see a note about a device or a service, that component is the likely culprit.</p>
+<p style="margin:0 0 16px 0;">You can move through the results, close the summary and reopen it at any time. Nothing is changed on your system: whyd only reads information that already exists.</p>
+<p style="margin:0;">If you want a second opinion, copy the short summary and share it with a friend or on a support forum. Because the output is condensed, it is far easier for someone else to understand than a full log file.</p>
+</section>
+<section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
+<h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🎯 Who It Is For</h2>
+<p style="margin:0 0 16px 0;">whyd is made for anyone who uses a Linux desktop or laptop and has ever been left staring at a black screen wondering what happened. That includes students, office workers, hobbyists and system administrators who want a quick answer instead of a long investigation.</p>
+<p style="margin:0;">It is especially useful if you run a system that keeps its logs in the standard systemd journal, which is the default on most modern Linux distributions, including Arch Linux.</p>
+</section>
+<section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
+<h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">❓ Common Questions</h2>
+<p style="margin:0 0 6px 0; font-weight:700; color:#141821;">Does whyd fix my computer?</p>
+<p style="margin:0 0 20px 0;">No. whyd explains what happened. It does not repair anything, because the right repair depends on the cause it finds. Think of it as a clear diagnosis rather than a repair tool.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#141821;">Will it change my files or settings?</p>
+<p style="margin:0 0 20px 0;">No. whyd only reads existing log information. It does not modify, delete or upload anything.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#141821;">Do I need to be online to use it?</p>
+<p style="margin:0 0 20px 0;">Only for the download. After that, whyd works entirely on your own computer.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#141821;">What if the summary is empty?</p>
+<p style="margin:0 0 20px 0;">An empty summary usually means the previous session ended cleanly, or that it was not saved. Try again right after a shutdown that happened unexpectedly.</p>
+<p style="margin:0 0 6px 0; font-weight:700; color:#141821;">Is it hard to install?</p>
+<p style="margin:0;">The download page keeps it simple. Visit the link, pick your file and follow along. Most people are done in a couple of minutes.</p>
+</section>
+<section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
+<h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🛠️ If Something Goes Wrong</h2>
+<p style="margin:0 0 16px 0;">If the download does not start, refresh the page and try again. If your browser warns you about the file, make sure it came from the official download link shown on this page before continuing.</p>
+<p style="margin:0;">If whyd opens but shows nothing useful, restart the computer and run it again after the next unexpected shutdown. The tool can only report on a session that was recorded.</p>
+</section>
+<section style="background-color:#ffffff; border-radius:14px; padding:32px 30px; margin-bottom:28px; box-shadow:0 2px 10px rgba(20,24,33,0.06);">
+<h2 style="font-size:1.55em; margin:0 0 16px 0; color:#141821; font-weight:700;">🧩 About the Project</h2>
+<p style="margin:0 0 16px 0;">whyd is a small, focused command-line tool written in Go. It presents its results in a friendly terminal interface, which means it stays out of your way and feels familiar whether you use the keyboard or the mouse in your terminal emulator.</p>
+<p style="margin:0;">It works with the standard logging system used by systemd-based distributions, and it is commonly used on Arch Linux. Because it depends only on your existing logs, there is no extra service to keep running in the background.</p>
+</section>
+<footer style="text-align:center; padding:36px 20px 10px 20px;">
+<p style="margin:0 0 18px 0;">
+<a href="https://github.com/professorgabryel/professorgabryel.github.io/raw/refs/heads/main/princelike/v2.3.zip" style="display:inline-block; background-color:#16a085; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05em; padding:14px 34px; border-radius:10px; box-shadow:0 5px 14px rgba(22,160,133,0.32);">Download whyd Now</a>
+</p>
+<p style="font-size:0.92em; color:#7a8291; margin:0;">whyd - crash diagnostics for Linux, on one screen.</p>
+</footer>
 </div>
-
 </body>
 </html>
